@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-21",
-  "generated_at_utc": "2026-12-21T23:39:39.722021Z",
+  "date": "2026-12-22",
+  "generated_at_utc": "2026-12-22T22:09:53.018365Z",
   "ayanamsha": "Lahiri",
   "source": "Swiss Ephemeris (Moshier) transits + classical Gochara rules; prose by Gemini",
   "signs": [
@@ -8,32 +8,32 @@
       "rashi": "Mesha",
       "rashi_english": "Aries",
       "favorable_planets": [
-        "Moon",
         "Mercury",
         "Jupiter",
         "Rahu"
       ],
       "unfavorable_planets": [
         "Sun",
+        "Moon",
         "Mars",
         "Venus",
         "Saturn",
         "Ketu"
       ],
-      "net_tenor": "mildly challenging",
+      "net_tenor": "challenging",
       "sade_sati": true,
-      "horoscope": "The day presents a mix of support and friction, so take tasks at a measured pace. Support from Jupiter and the Moon aids your clarity, though your ongoing Sade Sati phase encourages patience with slower routines. Keep conversations gentle and avoid rushing into demanding commitments today."
+      "horoscope": "Today asks for patience and steady nerves, as transits lean toward testing your stamina. With your ongoing Sade Sati phase emphasizing discipline, avoid rushing into contentious discussions. Leaning on calm intellect and thoughtful guidance will help you navigate today's sluggish pace smoothly."
     },
     {
       "rashi": "Vrishabha",
       "rashi_english": "Taurus",
       "favorable_planets": [
+        "Moon",
         "Saturn",
         "Ketu"
       ],
       "unfavorable_planets": [
         "Sun",
-        "Moon",
         "Mars",
         "Mercury",
         "Jupiter",
@@ -42,27 +42,27 @@
       ],
       "net_tenor": "challenging",
       "sade_sati": false,
-      "horoscope": "Today may feel demanding, requiring extra emotional composure and patience. With several planetary transits pushing for restraint, focus on conserving energy rather than initiating friction. Ground yourself in quiet routine, let minor disagreements slide, and give yourself space to rest this evening."
+      "horoscope": "A demanding day requires you to ground your expectations and conserve mental energy. Minor friction or sudden delays could test your resolve, but emotional composure will carry you through. Avoid unnecessary debates with peers and focus on handling routine duties with quiet perseverance."
     },
     {
       "rashi": "Mithuna",
       "rashi_english": "Gemini",
       "favorable_planets": [
-        "Moon",
         "Mars",
         "Mercury",
         "Venus"
       ],
       "unfavorable_planets": [
         "Sun",
+        "Moon",
         "Jupiter",
         "Saturn",
         "Rahu",
         "Ketu"
       ],
-      "net_tenor": "mildly challenging",
+      "net_tenor": "challenging",
       "sade_sati": false,
-      "horoscope": "You may experience a slightly uneven rhythm today, where communication flows well but external obstacles test your focus. Lean on your natural adaptability to navigate minor delays. Maintaining realistic expectations in personal interactions will help keep your day smooth and balanced."
+      "horoscope": "Planetary support is subdued today, making it important to proceed with caution and realistic expectations. Communication may feel slightly muddled, so double-check your facts before expressing strong opinions. Take a step back, prioritize basic self-care, and tackle one small task at a time."
     },
     {
       "rashi": "Karka",
@@ -82,27 +82,27 @@
       ],
       "net_tenor": "mildly challenging",
       "sade_sati": false,
-      "horoscope": "Your inner mood stays warm and supported by Jupiter and the Moon, even if external pressures cause slight friction. Take your time with key tasks and avoid getting drawn into unnecessary debates. Prioritize calm domestic moments to recharge your emotional reserves."
+      "horoscope": "A mixed day unfolds with gentle inner clarity despite a few minor outer roadblocks. While emotional stability remains a strength, everyday tasks could encounter slight resistance. Approach your interactions with warmth and patience, allowing yourself extra time to finish duties without feeling pressured."
     },
     {
       "rashi": "Simha",
       "rashi_english": "Leo",
       "favorable_planets": [
+        "Moon",
         "Mercury",
         "Venus",
         "Rahu"
       ],
       "unfavorable_planets": [
         "Sun",
-        "Moon",
         "Mars",
         "Jupiter",
         "Saturn",
         "Ketu"
       ],
-      "net_tenor": "challenging",
+      "net_tenor": "mildly challenging",
       "sade_sati": false,
-      "horoscope": "Energy levels could fluctuate today, making it wise to keep your schedule light and manageable. Rely on thoughtful communication and tact rather than sheer willpower to resolve misunderstandings. Give yourself permission to pause and reflect before reacting to unexpected changes."
+      "horoscope": "The daily atmosphere suggests a thoughtful, measured approach rather than bold initiatives. You might encounter subtle resistance in routine matters, though friendly exchanges provide welcome relief. Keep your schedule flexible and focus on preserving personal harmony rather than pushing for immediate results."
     },
     {
       "rashi": "Kanya",
@@ -122,14 +122,13 @@
       ],
       "net_tenor": "challenging",
       "sade_sati": false,
-      "horoscope": "A demanding transit setup calls for a grounded, observant approach today. Minor delays or misaligned expectations can be handled easily if you refrain from overanalyzing every detail. Direct your focus toward simple, comforting routines and keep interactions calm and unhurried."
+      "horoscope": "Today presents several roadblocks that call for a low profile and careful pacing. Your physical and mental energy may dip, so avoid overextending yourself with non-essential commitments. Cultivate patience in personal relationships and allow simple routines to anchor your day."
     },
     {
       "rashi": "Tula",
       "rashi_english": "Libra",
       "favorable_planets": [
         "Sun",
-        "Moon",
         "Mars",
         "Mercury",
         "Jupiter",
@@ -138,11 +137,12 @@
         "Ketu"
       ],
       "unfavorable_planets": [
+        "Moon",
         "Rahu"
       ],
       "net_tenor": "very favorable",
       "sade_sati": false,
-      "horoscope": "This is a highly supportive and harmonious day, offering clarity, vitality, and smooth interactions. With most planetary transits working in your favor, your efforts meet with ease and genuine cooperation. Use this positive momentum to connect warmly with others and enjoy a sense of fulfillment."
+      "horoscope": "An exceptionally bright and supportive planetary alignment brings clarity, enthusiasm, and ease to your day. You will find it simple to resolve pending matters and connect harmoniously with loved ones. Embrace this positive momentum to pursue meaningful goals and enjoy a deeply fulfilling day."
     },
     {
       "rashi": "Vrishchika",
@@ -162,18 +162,18 @@
       ],
       "net_tenor": "challenging",
       "sade_sati": false,
-      "horoscope": "The day calls for conscious composure as conflicting demands may drain your enthusiasm. Finding solace in creative or quiet personal moments will help balance external friction. Keep a low profile, avoid confrontations, and trust that a calm, steady attitude will guide you through smoothly."
+      "horoscope": "Transits indicate a challenging day where composure and restraint are your greatest allies. Tensions or miscommunications could surface unexpectedly, making it wise to pause before reacting. Focus on maintaining your inner balance and let non-urgent matters wait for a smoother time."
     },
     {
       "rashi": "Dhanu",
       "rashi_english": "Sagittarius",
       "favorable_planets": [
+        "Moon",
         "Jupiter",
         "Venus"
       ],
       "unfavorable_planets": [
         "Sun",
-        "Moon",
         "Mars",
         "Mercury",
         "Saturn",
@@ -182,7 +182,7 @@
       ],
       "net_tenor": "challenging",
       "sade_sati": false,
-      "horoscope": "Obstacles or minor miscommunications may test your optimism today, making it important to pace yourself gently. Even with challenging transits, leaning into inner gratitude and kindness will preserve your peace of mind. Postpone heavy decisions and focus on nurturing your closest relationships."
+      "horoscope": "You may feel that progress is sluggish today, testing your optimism and patience. While your deeper emotional instincts remain steady, external plans might face friction or hesitation. Keep your interactions gentle, simplify your daily agenda, and avoid placing excessive demands on yourself."
     },
     {
       "rashi": "Makara",
@@ -202,47 +202,47 @@
       ],
       "net_tenor": "challenging",
       "sade_sati": false,
-      "horoscope": "You may encounter persistent delays or resistance in your daily flow, urging a disciplined and patient mindset. Avoid taking on more than is necessary, as conserving mental bandwidth is key today. Stick to familiar duties and maintain a calm, diplomatic demeanor with colleagues and family."
+      "horoscope": "A demanding day calls upon your natural resilience and grounded discipline. You might feel weighed down by routine responsibilities, so avoid taking on extra burdens from others. Staying organized and moving through tasks at a steady, unhurried pace will keep you centered."
     },
     {
       "rashi": "Kumbha",
       "rashi_english": "Aquarius",
       "favorable_planets": [
         "Sun",
-        "Moon",
         "Mercury",
         "Jupiter",
         "Venus",
         "Ketu"
       ],
       "unfavorable_planets": [
+        "Moon",
         "Mars",
         "Saturn",
         "Rahu"
       ],
-      "net_tenor": "very favorable",
+      "net_tenor": "favorable",
       "sade_sati": true,
-      "horoscope": "A delightful surge of positive transit energy brings harmony, mental clarity, and fruitful engagements today. Although you are navigating your broader Sade Sati phase, daily influences offer steady support and confidence. Embrace collaborative efforts and enjoy uplifting conversations with those around you."
+      "horoscope": "Favorable planetary transits bring mental clarity, supportive interactions, and a welcome sense of optimism today. Although your ongoing Sade Sati transit asks for long-term responsibility and perseverance, the immediate cosmic climate is distinctly encouraging. Enjoy meaningful conversations and direct your renewed focus toward constructive activities."
     },
     {
       "rashi": "Meena",
       "rashi_english": "Pisces",
       "favorable_planets": [
         "Sun",
+        "Moon",
         "Mars",
         "Venus",
         "Rahu"
       ],
       "unfavorable_planets": [
-        "Moon",
         "Mercury",
         "Jupiter",
         "Saturn",
         "Ketu"
       ],
-      "net_tenor": "mildly challenging",
+      "net_tenor": "favorable",
       "sade_sati": true,
-      "horoscope": "A mixed day unfolds where dynamic drive meets a need for emotional grounding under your ongoing Sade Sati cycle. While vitality remains solid, mental restlessness could surface if you rush. Focus on completing one task at a time and reserve the evening for quiet personal unwinding."
+      "horoscope": "A harmonious alignment lifts your spirits, bringing emotional balance and practical vitality throughout the day. Even as you navigate the introspective growth of your Sade Sati phase, today's transits offer smooth sailing and mutual goodwill. Make time to nurture your closest bonds and appreciate the day's easy flow."
     }
   ]
 }
